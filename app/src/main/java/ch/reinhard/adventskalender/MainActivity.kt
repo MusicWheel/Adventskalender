@@ -74,7 +74,7 @@ class MainActivity : Activity() {
         }
     }
 
-    private class Speicher(context: Context) {
+    class Speicher(context: Context) {
         private val prefs =
             context.applicationContext.getSharedPreferences("kalender", Context.MODE_PRIVATE)
 
