@@ -29,7 +29,7 @@ jobs:
           chmod +x gradlew
           ./gradlew assembleRelease --stacktrace
           mkdir -p out
-          cp app/build/outputs/apk/release/app-release.apk "out/Adventskalender-1.0.${GITHUB_RUN_NUMBER}.apk"
+          cp app/build/outputs/apk/release/app-release.apk "out/Adventskalender-1.1.${GITHUB_RUN_NUMBER}.apk"
 
       - uses: actions/upload-artifact@v4
         with:
@@ -39,8 +39,8 @@ jobs:
       # Release mit der APK: auf dem Handy unter github.com/MusicWheel/Adventskalender/releases herunterladbar
       - uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.0.${{ github.run_number }}
-          name: Adventskalender 1.0.${{ github.run_number }}
+          tag_name: v1.1.${{ github.run_number }}
+          name: Adventskalender 1.1.${{ github.run_number }}
           body: "APK herunterladen und auf dem Handy antippen. Updates einfach über die alte Version installieren."
           files: out/*.apk
           make_latest: true

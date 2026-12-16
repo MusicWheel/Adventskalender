@@ -12,10 +12,10 @@ android {
         minSdk = 26
         targetSdk = 35
         // Bei jedem GitHub-Build automatisch hochzählen, damit Updates installierbar sind.
-        // Start bei 101, damit GitHub-Builds immer neuer sind als die erste, lokal gebaute APK.
+        // Start bei 201, damit GitHub-Builds immer neuer sind als die lokal gebauten APKs.
         val runNumber = System.getenv("GITHUB_RUN_NUMBER")?.toIntOrNull() ?: 0
-        versionCode = 100 + runNumber
-        versionName = "1.0.$runNumber"
+        versionCode = 200 + runNumber
+        versionName = "1.1.$runNumber"
     }
 
     // Fester Signaturschlüssel: Alle Builds sind gleich signiert,

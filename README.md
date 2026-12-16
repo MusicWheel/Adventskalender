@@ -14,12 +14,12 @@ Ein Knopfdruck spielt ein zufälliges Weihnachtsjingle. Danach geht das Fenster 
 | `app/src/main/java/…/MainActivity.kt` | Android-Hülle, speichert den Spielstand |
 | `app/src/main/assets/index.html` | Oberfläche |
 | `app/src/main/assets/logik.js` | Spiellogik (Anzahl Zahlen und Joker oben in der Datei) |
-| `app/src/main/assets/jingles/` | Acht Jingles, erzeugt mit `tools/jingles.py` |
+| `app/src/main/assets/jingles/` | Acht Jingles (Rock, Punk, Dance-Pop), erzeugt mit `tools/jingles.py` |
 | `tools/logik.test.js` | Tests: `node --test tools/logik.test.js` |
 | `tools/lokal_bauen.sh` | APK ohne Gradle bauen |
 
 ## Build und Installation
-Jeder Push auf `main` testet die Logik, baut die APK und legt sie unter **Releases** ab (Version `1.0.<Build-Nummer>`).
+Jeder Push auf `main` testet die Logik, baut die APK und legt sie unter **Releases** ab (Version `1.1.<Build-Nummer>`).
 APK auf dem Handy herunterladen, antippen, «Unbekannte Apps» erlauben, installieren. Updates einfach darüber installieren, der Spielstand bleibt.
 Der Signaturschlüssel liegt im Repository, darum sollte es **privat** bleiben.
 
