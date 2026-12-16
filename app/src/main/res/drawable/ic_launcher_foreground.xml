@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tanne mit Stern, sichtbarer Bereich 66dp in der Mitte -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#F8EFDD"
+        android:pathData="M54,35 L66,51 H60 L71,65 H64 L76,79 H57.5 V86 H50.5 V79 H32 L44,65 H37 L48,51 H42 Z" />
+    <path
+        android:fillColor="#E9B949"
+        android:pathData="M54,21 L56.4,27.2 L63,27.6 L57.9,31.8 L59.6,38.2 L54,34.6 L48.4,38.2 L50.1,31.8 L45,27.6 L51.6,27.2 Z" />
+</vector>
